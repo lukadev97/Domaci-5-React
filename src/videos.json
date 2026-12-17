@@ -1,0 +1,14 @@
+[
+  {
+    "id": "1",
+    "title": "React Tutorial for Beginners",
+    "url": "https://www.youtube.com/watch?v=SqcY0GlETPk&t=163s",
+    "cover": "https://img.youtube.com/vi/SqcY0GlETPk/maxresdefault.jpg"
+  },
+  {
+    "id": "2",
+    "title": "Learn CSS in 1 hour",
+    "url": "https://www.youtube.com/watch?v=wRNinF7YQqQ",
+    "cover": "https://img.youtube.com/vi/wRNinF7YQqQ/maxresdefault.jpg"
+  }
+]
