@@ -1,8 +1,6 @@
-import VIDEOS from "./../videos.json";
-
-function AllVideos() {
+function AllVideos({videos}) {
     return (
-        VIDEOS.map((video) => (
+        videos.map((video) => (
             <a href={video.url} target="_blank">
                 <img src={video.cover} alt={video.title} style={{
                     width: "300px",
