@@ -1,5 +1,5 @@
 const NotFoundPage = () => {
-    return (<p>Video does not found</p>);
+    return (<p>Page Not Found!</p>);
 }
 
 export default NotFoundPage;
